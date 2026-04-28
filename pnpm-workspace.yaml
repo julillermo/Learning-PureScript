@@ -1,0 +1,4 @@
+packages:
+  # - "!passthroughs/2025/*"
+  - "apps/*"
+minimumReleaseAge: 4320
